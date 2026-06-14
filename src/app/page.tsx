@@ -1,7 +1,11 @@
+import LandingPage from "./LandingPage";
+
+export const metadata = {
+  title: "Fisio — Professional Booking for Therapists",
+  description:
+    "Fisio gives therapists a professional booking page in minutes. Clients book directly — no phone tag, no back-and-forth.",
+};
+
 export default function Home() {
-  return (
-    <main className="flex min-h-screen items-center justify-center">
-      <h1 className="text-2xl font-semibold text-gray-800">Hello World</h1>
-    </main>
-  );
+  return <LandingPage />;
 }

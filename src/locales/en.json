@@ -1,0 +1,100 @@
+{
+  "nav": {
+    "forTherapists": "For therapists",
+    "howItWorks": "How it works",
+    "login": "Log in",
+    "getStarted": "Get started"
+  },
+  "hero": {
+    "eyebrow": "Booking, simplified",
+    "headline1": "Your practice,",
+    "headline2": "your",
+    "headline3": "schedule,",
+    "headline4": "online.",
+    "sub": "Fisio gives therapists a professional booking page in minutes. Clients book directly — no phone tag, no back-and-forth.",
+    "cta": "Create your page",
+    "secondary": "See how it works"
+  },
+  "mockup": {
+    "title": "Book an appointment",
+    "name": "Dr. Sofia Alves",
+    "specialty": "Clinical Psychologist",
+    "dateLabel": "Available — Mon 14 Apr"
+  },
+  "howItWorks": {
+    "label": "How it works",
+    "steps": [
+      {
+        "title": "Register & get approved",
+        "desc": "Sign up as a therapist. Once approved, your account is activated within 24 hours."
+      },
+      {
+        "title": "Set your availability",
+        "desc": "Define your weekly schedule, slot duration, and any days off. Generate slots in one click."
+      },
+      {
+        "title": "Share your link",
+        "desc": "Send clients to your unique booking page. They pick a slot and confirm — done."
+      }
+    ]
+  },
+  "features": {
+    "label": "What you get",
+    "items": [
+      {
+        "title": "Smart scheduling",
+        "desc": "Morning and afternoon windows per day. Slot durations from 30 to 120 minutes."
+      },
+      {
+        "title": "Custom booking URL",
+        "desc": "Your own handle at fisio.kaminolabs.dev — shareable, professional, memorable."
+      },
+      {
+        "title": "Client recognition",
+        "desc": "Returning clients are recognised by email — no account needed on their side."
+      },
+      {
+        "title": "Calendar view",
+        "desc": "Weekly overview of all your appointments with full client contact details."
+      }
+    ]
+  },
+  "cta": {
+    "headline1": "Ready to",
+    "headline2": "simplify",
+    "headline3": "your bookings?",
+    "sub": "Join Fisio and give your clients a frictionless way to book.",
+    "primary": "Create your page",
+    "secondary": "Log in"
+  },
+  "footer": {
+    "rights": "All rights reserved."
+  },
+  "register": {
+    "eyebrow": "Join Fisio",
+    "headline": "Create your therapist account",
+    "sub": "Create your account and get your personal booking page instantly.",
+    "fullName": "Full name",
+    "fullNamePlaceholder": "Dr. Sofia Alves",
+    "email": "Email address",
+    "emailPlaceholder": "you@example.com",
+    "password": "Password",
+    "passwordPlaceholder": "Min. 6 characters",
+    "confirmPassword": "Confirm password",
+    "confirmPasswordPlaceholder": "Repeat your password",
+    "submit": "Submit registration",
+    "submitting": "Submitting...",
+    "loginPrompt": "Already have an account?",
+    "loginLink": "Log in",
+    "backHome": "← Back to home",
+    "loginNow": "Log in now",
+    "successTitle": "Account created!",
+    "successMessage": "You're all set. Log in now to set up your booking page.",
+    "errorTitle": "Something went wrong",
+    "passwordStrengthWeak": "Weak",
+    "passwordStrengthFair": "Fair",
+    "passwordStrengthGood": "Good",
+    "passwordStrengthStrong": "Strong",
+    "passwordStrengthLabel": "Password strength"
+  }
+}

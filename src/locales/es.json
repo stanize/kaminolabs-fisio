@@ -1,0 +1,100 @@
+{
+  "nav": {
+    "forTherapists": "Para terapeutas",
+    "howItWorks": "Cómo funciona",
+    "login": "Iniciar sesión",
+    "getStarted": "Comenzar"
+  },
+  "hero": {
+    "eyebrow": "Reservas, simplificadas",
+    "headline1": "Tu consulta,",
+    "headline2": "tu",
+    "headline3": "horario,",
+    "headline4": "en línea.",
+    "sub": "Fisio da a los terapeutas una página de reservas profesional en minutos. Los clientes reservan directamente — sin llamadas, sin idas y venidas.",
+    "cta": "Crea tu página",
+    "secondary": "Ver cómo funciona"
+  },
+  "mockup": {
+    "title": "Reservar una cita",
+    "name": "Dra. Sofia Alves",
+    "specialty": "Psicóloga Clínica",
+    "dateLabel": "Disponible — Lun 14 Abr"
+  },
+  "howItWorks": {
+    "label": "Cómo funciona",
+    "steps": [
+      {
+        "title": "Regístrate y obtén aprobación",
+        "desc": "Regístrate como terapeuta. Una vez aprobado, tu cuenta se activa en 24 horas."
+      },
+      {
+        "title": "Configura tu disponibilidad",
+        "desc": "Define tu horario semanal, duración de las citas y días libres. Genera franjas con un clic."
+      },
+      {
+        "title": "Comparte tu enlace",
+        "desc": "Envía a tus clientes a tu página de reservas única. Eligen una franja y confirman — listo."
+      }
+    ]
+  },
+  "features": {
+    "label": "Qué incluye",
+    "items": [
+      {
+        "title": "Agenda inteligente",
+        "desc": "Franjas de mañana y tarde por día. Duraciones de sesión de 30 a 120 minutos."
+      },
+      {
+        "title": "URL de reservas personalizada",
+        "desc": "Tu propio nombre en fisio.kaminolabs.dev — fácil de compartir, profesional y memorable."
+      },
+      {
+        "title": "Reconocimiento de clientes",
+        "desc": "Los clientes habituales se identifican por email — sin necesidad de crear una cuenta."
+      },
+      {
+        "title": "Vista de calendario",
+        "desc": "Resumen semanal de todas tus citas con los datos de contacto completos del cliente."
+      }
+    ]
+  },
+  "cta": {
+    "headline1": "¿Listo para",
+    "headline2": "simplificar",
+    "headline3": "tus reservas?",
+    "sub": "Únete a Fisio y ofrece a tus clientes una forma sencilla de reservar.",
+    "primary": "Crea tu página",
+    "secondary": "Iniciar sesión"
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados."
+  },
+  "register": {
+    "eyebrow": "Únete a Fisio",
+    "headline": "Crea tu cuenta de terapeuta",
+    "sub": "Crea tu cuenta y obtén tu página de reservas al instante.",
+    "fullName": "Nombre completo",
+    "fullNamePlaceholder": "Dra. Sofia Alves",
+    "email": "Correo electrónico",
+    "emailPlaceholder": "tu@ejemplo.com",
+    "password": "Contraseña",
+    "passwordPlaceholder": "Mín. 6 caracteres",
+    "confirmPassword": "Confirmar contraseña",
+    "confirmPasswordPlaceholder": "Repite tu contraseña",
+    "submit": "Enviar solicitud",
+    "submitting": "Enviando...",
+    "loginPrompt": "¿Ya tienes cuenta?",
+    "loginLink": "Iniciar sesión",
+    "backHome": "← Volver al inicio",
+    "loginNow": "Iniciar sesión",
+    "successTitle": "¡Cuenta creada!",
+    "successMessage": "Todo listo. Inicia sesión ahora para configurar tu página.",
+    "errorTitle": "Algo salió mal",
+    "passwordStrengthWeak": "Débil",
+    "passwordStrengthFair": "Regular",
+    "passwordStrengthGood": "Buena",
+    "passwordStrengthStrong": "Fuerte",
+    "passwordStrengthLabel": "Seguridad de la contraseña"
+  }
+}
